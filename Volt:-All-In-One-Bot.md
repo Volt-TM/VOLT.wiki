@@ -1,8 +1,12 @@
 # **VOLT PURPOSE**
 Volt Is Designed Mainly For Fun And Moderation Purposes . Volt Can Do Moderation with Logging Feature Also Available . It Has Many Fun Commands And Also Have Economy Feature . Volt Also Have A Chat Ranking . Adding Volt To Your Server Can Keep Your Server Both Safe And Entertained At The Same Time
 
-#**REQUIREMENTS**
+
+
+# **REQUIREMENTS**
 You Should Have A Strong Knowledge Of Discord Bots And Discord
+
+
 
 # **ALL COMMANDS**
 Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation Will Be Based On Its Global Prefix. You Can Change Global Prefix i.e + To Your Own Server Custom Prefix
