@@ -8,3 +8,8 @@ This Documentation Will Contain All About Volt
 
 
 2. [bot invite](https://github.com/notadevps/VOLT/wiki/BOT-INVITE)
+
+
+
+
+3. [bot info](https://github.com/notadevps/VOLT/wiki/Bot-Info)
