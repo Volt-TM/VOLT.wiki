@@ -1,0 +1,1 @@
+[click me to invite bot to your server](https://discord.com/oauth2/authorize?client_id=710534645405581353&permissions=8&scope=bot)
