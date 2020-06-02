@@ -69,18 +69,18 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 **ECONOMY BOT**
 
-1.`work` Works And Gives You Coins
+1. `work` Works And Gives You Coins
 2. `beg` Begs You And Gives You Coins
 3. `balance` Shows Your Balance
-4.`profile` Shows Your Profile
-5.`store` Shows Item In store
-6.`buy <car/mansion/bronze rank/nikes> buys things from store
-7.`pay` Pays User Some Coin
-8.`deposit <amount/all>` Deposits Your Amount In Bank
-9.`withdraw <amount/all>` Withdraws Amount From bank
-10.`sell <item>` Sells Item 
-11.`leaderboard <coins/cars/mansion/nikes>` Shows Leaderboard
-12.`roulette <color> <coins>` Gambling
+4. `profile` Shows Your Profile
+5. `store` Shows Item In store
+6. `buy <car/mansion/bronze rank/nikes>` buys things from store
+7. `pay` Pays User Some Coin
+8. `deposit <amount/all>` Deposits Your Amount In Bank
+9. `withdraw <amount/all>` Withdraws Amount From bank
+10. `sell <item>` Sells Item 
+11. `leaderboard <coins/cars/mansion/nikes>` Shows Leaderboard
+12. `roulette <color> <coins>` Gambling
 
 **Chat Ranking**
 In Chat Ranking Every Message You Send Is 1 point And Every 400 Points Are Level Up 
@@ -88,14 +88,14 @@ In Chat Ranking Every Message You Send Is 1 point And Every 400 Points Are Level
 
 
 
-1.`rankchannel <channelid>` All The Level Up Messages Will Be Showed In This Channel
-2.`rank <user>` Shows Rank You Can Also Write `rank` To Show Your rank
-3.`lb` Shows Leaderboard Of User Server
+1. `rankchannel <channelid>` All The Level Up Messages Will Be Showed In This Channel
+2. `rank <user>` Shows Rank You Can Also Write `rank` To Show Your rank
+3. `lb` Shows Leaderboard Of User Server
 
 
 **Welcome**
 
-1.`channel <id>` Sets The Welcome Channel Of Your Server
+1. `channel <id>` Sets The Welcome Channel Of Your Server
 
 
 
