@@ -33,3 +33,69 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 12. `addrole <user> <role> <reason>` Adds Role To A User
 13. `removerole <user> <role>` Removes A Role From A User
 
+
+**Fun & Utility Commands**
+1. `serverinfo` Gives The Info Of Server You Are In
+2. `whois <user>` Gives User Information
+3. `f <user>` 
+4.`advice` Gives Advise
+5. `8ball <question>` Ask Bot A Question
+6. `find <text>` Works As A Dictionary
+7. `say <text>` Says Something
+8. `embed <text>` Embeds Your Text
+9. `announce <channel> <text>` Announces Your Text In A Channel
+10.`love <user>` Another Fun Command
+11. `rps <rock/paper/scissors>` Game
+12. `avatar <userid>` To Get Avatar Of A Userid
+13. `av <mention>` Gets Avatar Of A User
+14. `timer <sec/min/hrs>` Sets A Timer
+15. `uptime` Gives Bot Uptime
+16.`minesweeper` Displays Minesweeper Game
+17. `base64 <encode/decode> <text>` Encodes Or Decodes A Text
+18.`gif <search>` Searches A Gif
+19. `quiz` Gives A Anime Quiz
+20.`ai <emojiname>` Gives Image Of Emoji's Name
+21. `stats` Give Stats Of Bot
+22.`nsfw` Only Works In Nsfw Channel
+23. `kiss <user>` A Roleplay Command
+24. `spank <user>` A Roleplay Command Only Works In Nsfw Channel
+25. `poke <user>` A Roleplay Command
+26. `feed <user>` A Roleplay Command
+27. `smack <user>` A Roleplay Command
+28. `cuddle <user>` A Roleplay Command
+29. `tickle <user>` A Roleplay Command
+
+
+
+**ECONOMY BOT**
+
+1.`work` Works And Gives You Coins
+2. `beg` Begs You And Gives You Coins
+3. `balance` Shows Your Balance
+4.`profile` Shows Your Profile
+5.`store` Shows Item In store
+6.`buy <car/mansion/bronze rank/nikes> buys things from store
+7.`pay` Pays User Some Coin
+8.`deposit <amount/all>` Deposits Your Amount In Bank
+9.`withdraw <amount/all>` Withdraws Amount From bank
+10.`sell <item>` Sells Item 
+11.`leaderboard <coins/cars/mansion/nikes>` Shows Leaderboard
+12.`roulette <color> <coins>` Gambling
+
+**Chat Ranking**
+In Chat Ranking Every Message You Send Is 1 point And Every 400 Points Are Level Up 
+
+
+
+
+1.`rankchannel <channelid>` All The Level Up Messages Will Be Showed In This Channel
+2.`rank <user>` Shows Rank You Can Also Write `rank` To Show Your rank
+3.`lb` Shows Leaderboard Of User Server
+
+
+**Welcome**
+
+1.`channel <id>` Sets The Welcome Channel Of Your Server
+
+
+
