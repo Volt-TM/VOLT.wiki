@@ -6,4 +6,4 @@ This Documentation Will Contain All About Volt
 
 
 
-2.[bot invite](https://github.com/notadevps/VOLT/wiki/BOT-INVITE)
+2. [bot invite](https://github.com/notadevps/VOLT/wiki/BOT-INVITE)
