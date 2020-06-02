@@ -1,1 +1,2 @@
-Welcome to the VOLT wiki!
+Welcome!
+This Documentation Will Contain All About Volt 
