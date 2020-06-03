@@ -38,7 +38,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 1. `serverinfo` Gives The Info Of Server You Are In
 2. `whois <user>` Gives User Information
 3. `f <user>` 
-4.`advice` Gives Advise
+4. `advice` Gives Advise
 5. `8ball <question>` Ask Bot A Question
 6. `find <text>` Works As A Dictionary
 7. `say <text>` Says Something
