@@ -82,15 +82,6 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 11. `leaderboard <coins/cars/mansion/nikes>` Shows Leaderboard
 12. `roulette <color> <coins>` Gambling
 
-**Chat Ranking**
-In Chat Ranking Every Message You Send Is 1 point And Every 400 Points Are Level Up 
-
-
-
-
-
-1. `rank <user>` Shows Rank You Can Also Write `rank` To Show Your rank
-2. `lb` Shows Leaderboard Of User Server
 
 
 **Welcome**
