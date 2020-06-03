@@ -88,9 +88,9 @@ In Chat Ranking Every Message You Send Is 1 point And Every 400 Points Are Level
 
 
 
-1. `rankchannel <channelid>` All The Level Up Messages Will Be Showed In This Channel
-2. `rank <user>` Shows Rank You Can Also Write `rank` To Show Your rank
-3. `lb` Shows Leaderboard Of User Server
+
+1. `rank <user>` Shows Rank You Can Also Write `rank` To Show Your rank
+2. `lb` Shows Leaderboard Of User Server
 
 
 **Welcome**
@@ -99,3 +99,6 @@ In Chat Ranking Every Message You Send Is 1 point And Every 400 Points Are Level
 
 
 
+**Invites**
+
+1. `inviteschannel <channelid>` To Get Invites When A User Joins Guild
