@@ -50,13 +50,13 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 13. `av <mention>` Gets Avatar Of A User
 14. `timer <sec/min/hrs>` Sets A Timer
 15. `uptime` Gives Bot Uptime
-16.`minesweeper` Displays Minesweeper Game
+16. `minesweeper` Displays Minesweeper Game
 17. `base64 <encode/decode> <text>` Encodes Or Decodes A Text
-18.`gif <search>` Searches A Gif
+18. `gif <search>` Searches A Gif
 19. `quiz` Gives A Anime Quiz
-20.`ai <emojiname>` Gives Image Of Emoji's Name
+20. `ai <emojiname>` Gives Image Of Emoji's Name
 21. `stats` Give Stats Of Bot
-22.`nsfw` Only Works In Nsfw Channel
+22. `nsfw` Only Works In Nsfw Channel
 23. `kiss <user>` A Roleplay Command
 24. `spank <user>` A Roleplay Command Only Works In Nsfw Channel
 25. `poke <user>` A Roleplay Command
