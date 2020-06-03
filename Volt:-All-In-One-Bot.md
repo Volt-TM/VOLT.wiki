@@ -44,7 +44,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 7. `say <text>` Says Something
 8. `embed <text>` Embeds Your Text
 9. `announce <channel> <text>` Announces Your Text In A Channel
-10.`love <user>` Another Fun Command
+10. `love <user>` Another Fun Command
 11. `rps <rock/paper/scissors>` Game
 12. `avatar <userid>` To Get Avatar Of A Userid
 13. `av <mention>` Gets Avatar Of A User
