@@ -83,13 +83,4 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 12. `roulette <color> <coins>` Gambling
 
 
-
-**Welcome**
-
-1. `channel <id>` Sets The Welcome Channel Of Your Server
-
-
-
-**Invites**
-
-1. `inviteschannel <channelid>` To Get Invites When A User Joins Guild
+**MUSIC AND RADIO FEATURE COMING SOON**
