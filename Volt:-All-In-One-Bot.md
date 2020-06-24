@@ -64,6 +64,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 27. `smack <user>` A Roleplay Command
 28. `cuddle <user>` A Roleplay Command
 29. `tickle <user>` A Roleplay Command
+30. `imgembd <link> <color> <text>` converts image in an embed
 
 
 
