@@ -13,3 +13,7 @@ This Documentation Will Contain All About Volt
 
 
 3. [bot info](https://github.com/notadevps/VOLT/wiki/Bot-Info)
+
+
+
+4. [Donate](https://github.com/notadevps/VOLT/wiki/Donate)
