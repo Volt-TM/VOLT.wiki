@@ -68,20 +68,26 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 
-**ECONOMY BOT**
-
-1. `work` Works And Gives You Coins
-2. `beg` Begs You And Gives You Coins
-3. `balance` Shows Your Balance
-4. `profile` Shows Your Profile
-5. `store` Shows Item In store
-6. `buy <car/mansion/bronze rank/nikes>` buys things from store
-7. `pay` Pays User Some Coin
-8. `deposit <amount/all>` Deposits Your Amount In Bank
-9. `withdraw <amount/all>` Withdraws Amount From bank
-10. `sell <item>` Sells Item 
-11. `leaderboard <coins/cars/mansion/nikes>` Shows Leaderboard
-12. `roulette <color> <coins>` Gambling
+**QUIZ**
+1. `quiz` Guves A Anime Quiz
+2. `money` every correct quiz answer adds 10 points as money and every wrong subtract 10
+3. `leaderbaord` Shows Money Leaderbaord 
 
 
-**MUSIC AND RADIO FEATURE COMING SOON**
+
+
+
+
+
+**MUSIC**
+1. `play <songname || url>` Plays Song 
+2. `skip` Skips Song
+2. `loop`  Loops The Current Queue
+3. `queue` Shows Queue
+4. `nowplaying` Shows Current Song
+5. `volume <integer>` Increases Or Decreases The Volume
+6. `shuffle` Shuffles Through The Queue
+7. `stop` Stops The Queue And Music
+8. `playlist` Plays A PLaylist Of Youtube 
+9. `purning` Shows If Enabled Or Disabled
+10.`remove` Removed Song From Queue
