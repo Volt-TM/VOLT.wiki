@@ -90,4 +90,4 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 7. `stop` Stops The Queue And Music
 8. `playlist` Plays A PLaylist Of Youtube 
 9. `purning` Shows If Enabled Or Disabled
-10.`remove` Removed Song From Queue
+10. `remove` Removed Song From Queue
