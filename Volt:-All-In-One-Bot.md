@@ -68,8 +68,8 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 
-**QUIZ**
-1. `quiz` Guves A Anime Quiz
+**POKECORD**
+1. `pokemon` Gives A Pokemon Quiz
 2. `money` every correct quiz answer adds 10 points as money and every wrong subtract 10
 3. `leaderbaord` Shows Money Leaderbaord 
 
