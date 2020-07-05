@@ -32,7 +32,8 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 11.`setnick <user/userid> <nickname>` Set's Users Nickname
 12. `addrole <user> <role> <reason>` Adds Role To A User
 13. `removerole <user> <role>` Removes A Role From A User
-
+14. `inviteinfo <guilds's invite>` Shows Info About A Guild Through Invite
+15. `channelinfo <id>` Gives Channel Info
 
 **Fun & Utility Commands**
 1. `serverinfo` Gives The Info Of Server You Are In
