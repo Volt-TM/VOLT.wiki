@@ -40,14 +40,14 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 2. `whois <user>` Gives User Information
 3. `f <user>` 
 4. `advice` Gives Advise
-5. `8ball <question>` Ask Bot A Question
+5. `8ball` <question>` Ask Bot A Question
 6. `find <text>` Works As A Dictionary
 7. `say <text>` Says Something
 8. `embed <text>` Embeds Your Text
 9. `announce <channel> <text>` Announces Your Text In A Channel
 10. `love <user>` Another Fun Command
 11. `rps <rock/paper/scissors>` Game
-12. `avatar <userid>` To Get Avatar Of A Userid
+12. `avatar <userid>` To Get Avatar Of A Userid Global 
 13. `av <mention>` Gets Avatar Of A User
 14. `timer <sec/min/hrs>` Sets A Timer
 15. `uptime` Gives Bot Uptime
