@@ -71,8 +71,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 **POKECORD**
 1. `pokemon` Gives A Pokemon Quiz
-2. `money` every correct quiz answer adds 10 points as money and every wrong subtract 10
-3. `leaderbaord` Shows Money Leaderbaord 
+
 
 
 
@@ -92,3 +91,24 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 8. `playlist` Plays A PLaylist Of Youtube 
 9. `purning` Shows If Enabled Or Disabled
 10. `remove` Removed Song From Queue
+
+
+
+
+
+**ECONOMY**
+1. `+beg` economy feature 
+2. `+work`  economy feature 
+3. `+daily`  economy feature 
+4. `+weekly`  economy feature 
+5. `+slut`  economy feature 
+6. `+rob`  economy feature 
+7. `+lb`  economy feature 
+8. `+store`  economy feature 
+9. `+buy`  economy feature 
+10. `+profile`  economy feature 
+
+
+
+**ANIME SEARCH**
+1. `+animesearch`
