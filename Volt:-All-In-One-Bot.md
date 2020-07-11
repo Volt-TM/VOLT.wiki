@@ -18,6 +18,13 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 1. `+prefix <desired prefix>` This Will Change Prefix Of Your Bot For Your Server Global Prefix Of Volt Is +
 2. Tagging Bot Will Give You Current Prefix For Your server
 
+
+
+**EXCLUSIVE**
+1. `imgembd <link> <color> <text>` converts image in an embed With You Choice Text And Color
+2. `inviteinfo <guilds's invite>` Shows Info About A Guild Through Invite Works With Any Guild's Invite Globally 
+
+
 **Moderation**
 1. `kick <user> <reason>` To kick A User From Guild .  
 2. `ban <user> <reason>` To Ban A User From Guild
@@ -58,14 +65,9 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 20. `ai <emojiname>` Gives Image Of Emoji's Name
 21. `stats` Give Stats Of Bot
 22. `nsfw` Only Works In Nsfw Channel
-23. `kiss <user>` A Roleplay Command
-24. `spank <user>` A Roleplay Command Only Works In Nsfw Channel
-25. `poke <user>` A Roleplay Command
-26. `feed <user>` A Roleplay Command
-27. `smack <user>` A Roleplay Command
-28. `cuddle <user>` A Roleplay Command
-29. `tickle <user>` A Roleplay Command
-30. `imgembd <link> <color> <text>` converts image in an embed
+
+
+
 
 
 
@@ -112,3 +114,24 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 **ANIME SEARCH**
 1. `+animesearch`
+
+
+
+
+
+
+**REACTIONS**
+
+
+23. `kiss <user>` A Roleplay Command
+24. `spank <user>` A Roleplay Command Only Works In Nsfw Channel
+25. `poke <user>` A Roleplay Command
+26. `feed <user>` A Roleplay Command
+27. `smack <user>` A Roleplay Command
+28. `cuddle <user>` A Roleplay Command
+29. `tickle <user>` A Roleplay Command
+30. `+smug <user>`A Roleplay Command
+31. `+pat <user>`A Roleplay Command
+32. `+baka <user>`A Roleplay Command
+33. `+meow <user>`A Roleplay Command
+34. `+woof <user>`A Roleplay Command
