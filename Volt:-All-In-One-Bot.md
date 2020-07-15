@@ -65,7 +65,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 20. `ai <emojiname>` Gives Image Of Emoji's Name
 21. `stats` Give Stats Of Bot
 22. `nsfw` Only Works In Nsfw Channel
-
+23. `weather <location>`
 
 
 
@@ -135,3 +135,25 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 32. `+baka <user>`A Roleplay Command
 33. `+meow <user>`A Roleplay Command
 34. `+woof <user>`A Roleplay Command
+
+
+
+
+
+**Canvas**
+
++triggred 
++clyde
++jail
++kisses <user>
++gay
++wasted
++wanted
++trash
++beautiful
++changemymind
++bed
++facepalm
++batslap
++rip
++delete
