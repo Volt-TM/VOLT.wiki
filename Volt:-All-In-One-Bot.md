@@ -66,8 +66,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 21. `stats` Give Stats Of Bot
 22. `nsfw` Only Works In Nsfw Channel
 23. `weather <location>`
-
-
+24. `+nasa <query>` A Nasa Search Command
 
 
 
@@ -93,22 +92,6 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 8. `playlist` Plays A PLaylist Of Youtube 
 9. `purning` Shows If Enabled Or Disabled
 10. `remove` Removed Song From Queue
-
-
-
-
-
-**ECONOMY**
-1. `+beg` economy feature 
-2. `+work`  economy feature 
-3. `+daily`  economy feature 
-4. `+weekly`  economy feature 
-5. `+slut`  economy feature 
-6. `+rob`  economy feature 
-7. `+lb`  economy feature 
-8. `+store`  economy feature 
-9. `+buy`  economy feature 
-10. `+profile`  economy feature 
 
 
 
