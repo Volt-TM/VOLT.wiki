@@ -123,20 +123,24 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 
-**Canvas**
+**Canvas Or Meme Everything In Here Is Meme As Photo **
 
 +triggred 
-+clyde
-+jail
-+kisses <user>
-+gay
-+wasted
-+wanted
-+trash
-+beautiful
-+changemymind
-+bed
-+facepalm
-+batslap
-+rip
-+delete
+`+clyde <quote>` Displays A Clyde Bot 
+`+jail <user>`  Displays User's Avatar In Jail
+`+kisses <user>`Displays User's Avatar Kissing
+`+gay <user>` Name Is Enough
+`+wasted <user>` Shows Wasted Avatar Of User
+`+wanted <user>` Shows Wanted Avatar Of User
+`+trash <user>` Trash User
+`+beautiful <user>` Meme
+`+changemymind <quote>`Meme
+`+bed <user>` Meme
+`+facepalm`
+`+batslap <user>` Meme
+`+rip <user>`
+`+delete <user>`
+`+gandhi <quote>`Converts Quote To Gandhi Image
+`+modi <quote>`
+`+draw <user>`
+`+heart <user>`
