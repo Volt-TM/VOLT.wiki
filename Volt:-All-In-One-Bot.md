@@ -125,22 +125,25 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 **Canvas Or Meme Everything In Here Is Meme As Photo**
 
-`+triggred `
-`+clyde <quote>` Displays A Clyde Bot 
-`+jail <user>`  Displays User's Avatar In Jail
-`+kisses <user>`Displays User's Avatar Kissing
-`+gay <user>` Name Is Enough
-`+wasted <user>` Shows Wasted Avatar Of User
-`+wanted <user>` Shows Wanted Avatar Of User
-`+trash <user>` Trash User
-`+beautiful <user>` Meme
-`+changemymind <quote>`Meme
-`+bed <user>` Meme
-`+facepalm`
-`+batslap <user>` Meme
-`+rip <user>`
-`+delete <user>`
-`+gandhi <quote>`Converts Quote To Gandhi Image
-`+modi <quote>`
-`+draw <user>`
-`+heart <user>`
+
+
+
+1. `+triggred `
+2. `+clyde <quote>` Displays A Clyde Bot 
+3. `+jail <user>`  Displays User's Avatar In Jail
+4. `+kisses <user>`Displays User's Avatar Kissing
+5. `+gay <user>` Name Is Enough
+6. `+wasted <user>` Shows Wasted Avatar Of User
+7. `+wanted <user>` Shows Wanted Avatar Of User
+8. `+trash <user>` Trash User
+9. `+beautiful <user>` Meme
+10. `+changemymind <quote>`Meme
+11. `+bed <user>` Meme
+12. `+facepalm`
+13. `+batslap <user>` Meme
+14. `+rip <user>`
+15. `+delete <user>`
+16. `+gandhi <quote>`Converts Quote To Gandhi Image
+17. `+modi <quote>`
+18. `+draw <user>`
+19. `+heart <user>`
