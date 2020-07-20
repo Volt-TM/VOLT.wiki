@@ -25,6 +25,26 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 2. `inviteinfo <guilds's invite>` Shows Info About A Guild Through Invite Works With Any Guild's Invite Globally 
 
 
+
+
+
+
+
+
+
+
+
+
+
+**Multiplayer**
+1. `+emojifight <user>`Can you type arrow emoji faster than anyone else has ever typed them before?
+2. `+battle <user>` Engage in a turn-based battle against another user 
+
+
+
+
+
+
 **Moderation**
 1. `kick <user> <reason>` To kick A User From Guild .  
 2. `ban <user> <reason>` To Ban A User From Guild
