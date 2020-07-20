@@ -123,9 +123,9 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 
-**Canvas Or Meme Everything In Here Is Meme As Photo **
+**Canvas Or Meme Everything In Here Is Meme As Photo**
 
-+triggred 
+`+triggred `
 `+clyde <quote>` Displays A Clyde Bot 
 `+jail <user>`  Displays User's Avatar In Jail
 `+kisses <user>`Displays User's Avatar Kissing
