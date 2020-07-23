@@ -16,4 +16,3 @@ This Documentation Will Contain All About Volt
 
 
 
-4. [Donate](https://github.com/notadevps/VOLT/wiki/Donate)
