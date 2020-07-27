@@ -114,14 +114,14 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 **MUSIC**
-1. `play <songname || url>` Plays Song 
+1. `play/p <songname || url>` Plays Song 
 2. `skip` Skips Song
 2. `loop`  Loops The Current Queue
-3. `queue` Shows Queue
+3. `queue/q` Shows Queue
 4. `nowplaying` Shows Current Song
 5. `volume <integer>` Increases Or Decreases The Volume
 6. `shuffle` Shuffles Through The Queue
-7. `stop` Stops The Queue And Music
+7. `stop/dc` Stops The Queue And Music
 8. `playlist` Plays A PLaylist Of Youtube 
 9. `purning` Shows If Enabled Or Disabled
 10. `remove` Removed Song From Queue
