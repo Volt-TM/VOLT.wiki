@@ -39,6 +39,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 **Multiplayer**
 1. `+emojifight <user>`Can you type arrow emoji faster than anyone else has ever typed them before?
 2. `+battle <user>` Engage in a turn-based battle against another user 
+3. `+ttt <user>` Tic Tac Toe
 
 
 
