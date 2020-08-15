@@ -186,3 +186,9 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 21. `tattoo <user>` 
 22. `drake <text> <text>` 
 23. `+button <text> <text>`
+24. `+sponge`
+25. `+fearno`
+26. `+caution`
+27. `+challenger` 
+28. `+dexter`
+29 `+3000`
