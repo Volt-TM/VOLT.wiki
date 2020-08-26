@@ -14,9 +14,6 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 **LOG SETUP**
 1. `+setup` To Do Log Setup Logs Will Contain Event Like Role Added,  Role Removed , Username Changed , Warn , Mute, Kick ,Ban, message edit.
 
- **PREFIX**
-1. `+prefix <desired prefix>` This Will Change Prefix Of Your Bot For Your Server Global Prefix Of Volt Is +
-2. Tagging Bot Will Give You Current Prefix For Your server
 
 
 
