@@ -192,4 +192,8 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 26. `+caution`
 27. `+challenger` 
 28. `+dexter`
-29 `+3000`
+29. `+3000`
+30. `+distractedbf`
+31. `+genie`
+32. `+ifthosekid`
+33. `+liberals`
