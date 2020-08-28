@@ -11,11 +11,6 @@ You Should Have A Strong Knowledge Of Discord Bots And Discord
 # **ALL COMMANDS**
 Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation Will Be Based On Its Global Prefix. You Can Change Global Prefix i.e + To Your Own Server Custom Prefix
 
-**LOG SETUP**
-1. `+setup` To Do Log Setup Logs Will Contain Event Like Role Added,  Role Removed , Username Changed , Warn , Mute, Kick ,Ban, message edit.
-
-
-
 
 **EXCLUSIVE**
 1. `imgembd <link> <color> <text>` converts image in an embed With You Choice Text And Color
