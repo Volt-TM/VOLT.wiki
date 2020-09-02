@@ -189,3 +189,6 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 31. `+genie`
 32. `+ifthosekid`
 33. `+liberals`
+34. `+spiderman`
+35. `+spongeburn`
+36. `+fourhrs`
