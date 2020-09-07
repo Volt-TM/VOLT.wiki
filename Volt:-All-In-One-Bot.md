@@ -83,6 +83,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 24. `+nasa <query>` A Nasa Search Command
 25. `+roles <role>` Give The Number Of People On A Role
 26. `+enlarge/+jumbo <emoji>` Like OwO
+27. `+editembed <id> <text>`Edits An Embed With Message Id
 
 
 
