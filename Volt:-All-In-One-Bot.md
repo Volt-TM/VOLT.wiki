@@ -108,7 +108,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 
-**MUSIC ONLY SOUNDCLOUD AND YT **
+**MUSIC ONLY SOUNDCLOUD AND YT**
 1. `play/p <songname || url>` Plays Song 
 2. `skip` Skips Song
 2. `loop`  Loops The Current Queue
