@@ -1,4 +1,4 @@
-# PREMIUM
+# DONATE
 
 PAYPAL 
 paypal.me/VOLTPREMIUM
