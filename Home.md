@@ -16,4 +16,4 @@ This Documentation Will Contain All About Volt
 
 
 
-4. [PREMIUM](https://github.com/notadevps/VOLT/wiki/PREMIUM)
+4. [DONATE](https://github.com/notadevps/VOLT/wiki/PREMIUM)
