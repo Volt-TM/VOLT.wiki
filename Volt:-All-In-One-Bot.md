@@ -200,3 +200,13 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 1. `+welcome <channel>`to set welcome
 2. `+welcomedisable>` to disable welcome 
 3. `+cchannel ` to view current welcome channel 
+
+
+
+
+
+
+**Adminonly**
+1. `+adminonly` - to enable admin only
+2. `+radminonly` - to disable
+3. `+cadminonly` - to check if adminonly is enabled on your guild
