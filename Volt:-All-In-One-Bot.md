@@ -150,8 +150,6 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 
-
-
 **Canvas Or Meme Everything In Here Is Meme As Photo**
 
 
@@ -193,7 +191,9 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 34. `+spiderman`
 35. `+spongeburn`
 36. `+fourhrs`
-
+37. `+board` 4 arguments seprated by , 
+38. `+enslaved <user>`
+38. `+bill <arg>`
 
 
 **Welcome**
