@@ -194,6 +194,24 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 37. `+board` 4 arguments seprated by , 
 38. `+enslaved <user>`
 38. `+bill <arg>`
+39. `+baby`
+40. `+wolverine`
+41. `+disgusting`
+42. `+tinder`
+43. `+burn`
+44. `+texttoimage`
+45. `+encode `
+46. `+chatroulette`
+47. `+respects`
+48. `+rotate`
+
+
+
+
+
+
+
+
 
 
 **Welcome**
