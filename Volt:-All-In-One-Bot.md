@@ -199,12 +199,6 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 
-**Welcome**
-1. `+welcome <channel>`to set welcome
-2. `+welcomedisable>` to disable welcome 
-3. `+cchannel ` to view current welcome channel 
-
-
 
 
 
