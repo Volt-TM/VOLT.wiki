@@ -13,7 +13,7 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 **EXCLUSIVE**
-1. `imgembd <link> <color> <text>` converts image in an embed With You Choice Text And Color
+1. `imgembd` converts image in an embed With You Choice Text And Color
 2. `inviteinfo <guilds's invite>` Shows Info About A Guild Through Invite Works With Any Guild's Invite Globally 
 3. You Can Chat With Volt In Dm
 
