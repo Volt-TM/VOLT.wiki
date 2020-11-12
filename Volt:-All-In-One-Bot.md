@@ -203,6 +203,16 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 **Adminonly**
+ admin perms required to run these 
 1. `+adminonly` - to enable admin only
 2. `+radminonly` - to disable
 3. `+cadminonly` - to check if adminonly is enabled on your guild
+
+
+
+
+**Custom Commands ** 
+manage messages required to run these
+1. `+cca/+customcommandadd <name> <text>` To Add A Custom Command 
+2. `+ccr /+customcommandremove <name>` To Remove A Created Custom Command 
+3. `+ccs / +customcommandshow` To Show All The Custom Command Created On A Guild
