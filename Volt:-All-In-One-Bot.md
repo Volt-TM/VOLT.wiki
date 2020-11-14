@@ -209,9 +209,8 @@ manage message perms required to run these
 
 
 
-**Pentesting ** 
+**Pentesting** 
 1. `+pingw <link>`
 2. `+dns <domain .com>` 
-3. `+traceroute <domain .com>`
 4. `+whois <domain>`
 5. `+iplocate <ip>`
