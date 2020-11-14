@@ -38,23 +38,6 @@ Volt Has Over 100+ Commands. Global Prefix Of Volt Is + . All This Documentation
 
 
 
-**Moderation**
-1. `kick <user> <reason>` To kick A User From Guild .  
-2. `ban <user> <reason>` To Ban A User From Guild
-3. `warn <user> <reason>` To Warn A User 
-4. `warnlevel <user>` To Check How Many Warnings User Have
-5. `clearwarns <user>` To Clear Warns Of  A User
-6. `mute <user> <reason>` Mute A User For This U Should Have A `Muted` Role In Server
-7. `unmute <user>` Unmutes A User
-8. `tempmute <user> <time>` Mutes A User For A Certain Time limit .Time Should Be In sec, min , hours
-9. `votekick <user>` Votekick's A User . Minimum Number Of Votes Should Be 3
-10. `purge <amount>` Clears Messages
-11.`setnick <user/userid> <nickname>` Set's Users Nickname
-12. `addrole <user> <role> <reason>` Adds Role To A User
-13. `removerole <user> <role>` Removes A Role From A User
-14. `inviteinfo <guilds's invite>` Shows Info About A Guild Through Invite
-15. `channelinfo <id>` Gives Channel Info
-
 **Fun & Utility Commands**
 1. `serverinfo` Gives The Info Of Server You Are In
 2. `whois <user>` Gives User Information
